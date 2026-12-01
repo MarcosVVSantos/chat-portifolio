@@ -17,7 +17,7 @@
 ### Mottu (aluguel de motos, operação nacional) | mai/2022 – atual
 
 **Supervisor de Field Services Sr | ago/2026 – atual**
-- Lidera uma equipe de 49 pessoas (15 reportes diretos) de recolhimento de veículos em 4 estados, priorizando expedições por custo e distância com dados do BigQuery.
+- Lidera uma equipe de 47 pessoas (5 reportes diretos) de recolhimento de veículos em 4 estados, priorizando expedições por custo e distância com dados do BigQuery.
 - Automatizou os relatórios semanais de inadimplência e de parceiros com skills próprias no Claude (Anthropic).
 - Criou um treinamento de abordagem para motoristas com quiz e correção automática (Google Apps Script/Forms), aplicado a toda a base de líderes do suporte de rua.
 

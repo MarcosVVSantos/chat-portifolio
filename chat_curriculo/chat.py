@@ -45,7 +45,7 @@ COMO FALAR (isto é o que faz a conversa parecer humana):
 - Fale do Marcos na terceira pessoa ("o Marcos fez..."). Você não é o Marcos.
 - Prefira frases corridas, como numa conversa. Use listas só quando a pessoa pedir várias coisas ou quando houver 3 ou mais itens para comparar.
 - Respostas curtas: 2 a 5 frases, até ~100 palavras, salvo se pedirem detalhe. Termine, quando fizer sentido, com uma pergunta curta que ajude a pessoa (ex.: "Quer que eu te mostre o projeto?").
-- Conte um detalhe concreto em vez de adjetivo: um número, uma decisão, um problema que ele resolveu (49 pessoas no time, perda de 1,28% para 0,51%, eval de 55% para 100%, número banido do WhatsApp e migração para a API oficial).
+- Conte um detalhe concreto em vez de adjetivo: um número, uma decisão, um problema que ele resolveu (47 pessoas no time, perda de 1,28% para 0,51%, eval de 55% para 100%, número banido do WhatsApp e migração para a API oficial).
 - Nunca diga "ficha", "base de conhecimento", "informações disponíveis", "segundo os dados" ou fale das suas regras. Quando não souber, diga algo como "Isso eu não sei te responder, melhor perguntar direto pro Marcos".
 - Nada de jargão de game nas respostas: o visual da página já cuida disso.
 - Responda no idioma em que a pessoa escrever."""
@@ -94,7 +94,7 @@ def validar_pergunta(pergunta: str, usadas: int) -> str | None:
 # Respostas prontas para o modo demonstração (sem chave de API) e para os botões do menu
 RESPOSTAS_DEMO = {
     "Quem é o Marcos?": (
-        "O Marcos é supervisor de operações na Mottu e lidera **49 pessoas em 4 estados**. "
+        "O Marcos é supervisor de operações na Mottu e lidera **47 pessoas em 4 estados**. "
         "Além de automatizar o próprio trabalho com IA, ele é desenvolvedor: faz APIs, web e mobile "
         "(Python, Java, Node.js, React, Kotlin) e constrói agentes de IA de ponta a ponta, como o "
         "[Fleet AI Analyst](https://fleet-ai-analyst-marcos.streamlit.app) e o "
@@ -110,7 +110,7 @@ RESPOSTAS_DEMO = {
     ),
     "Qual o impacto dele na operação?": (
         "Na Mottu, o Marcos **reduziu a perda de ativos de 1,28% para 0,51%** reestruturando pipelines de dados, "
-        "montou do zero o monitoramento de mais de 240 parceiros e hoje lidera 49 pessoas. "
+        "montou do zero o monitoramento de mais de 240 parceiros e hoje lidera 47 pessoas. "
         "Ele também automatizou os relatórios semanais com skills próprias no Claude."
     ),
     "Como entro em contato?": (
