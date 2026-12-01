@@ -9,7 +9,7 @@
 - Supervisor de operações que automatiza o próprio trabalho com IA: cria skills de LLM, fluxos n8n e pipelines no BigQuery que viram relatórios, alertas e decisões para equipes de campo.
 - Também é desenvolvedor de software: estuda Desenvolvimento de Software Multiplataforma na FATEC e constrói aplicações completas, do back-end ao front-end e mobile, com Python (FastAPI), Java (Spring Boot), Node.js (Express), React, React Native e Kotlin (Android).
 - Construiu do zero um agente de WhatsApp com tool calling e servidor MCP, testado em piloto real com cliente, e uma plataforma web full-stack para produtores musicais (TrackHub) publicada online.
-- Objetivo profissional: transformar problemas de operação em agentes e ferramentas de IA. Busca oportunidades em IA aplicada, no perfil de "AI Builder": usar IA para construir soluções de ponta a ponta.
+- Objetivo profissional: atuar com dados, desenvolvimento de software e automação para resolver problemas reais de operação. Busca oportunidades em análise e engenharia de dados, desenvolvimento de sistemas e IA aplicada.
 - O diferencial dele é juntar quatro coisas que raramente vêm juntas: experiência de operação (sabe onde dói), dados (SQL, BigQuery, Power BI), desenvolvimento de software (APIs, web e mobile) e IA aplicada (agentes, LLMs, MCP). Ele não depende de outra pessoa para tirar uma ideia do papel: entende o problema, modela os dados, escreve o código e coloca no ar.
 
 ## Experiência
